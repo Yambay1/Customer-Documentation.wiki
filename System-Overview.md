@@ -8,6 +8,8 @@ Yambay’s product suite contains many components that work together to help uti
 6)	ADMS application is used to maintain an up-to-date view of PowerOn Schematic and Geographic network to the field-crew.
 7)	Administration Console a web-client used by a System Administrator to manage the Mobility Server e.g., set-up users and devices, monitor transactions.
 8)	Visualisation Server application is, optionally, used to manage the styling and publishing of geospatial information for presentation to Field Crews.
+
+
 In this installation guide we discuss the install of the Mobility Server and the system configurations that support it.
   
 
